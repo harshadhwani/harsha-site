@@ -145,32 +145,103 @@
         "note": "'X'mbar' in the brief - unclear, confirm"
       },
       {
-        "date": "2026-12-13",
+        "date": "2026-12-02",
+        "title": "Bhajana Bharata 6",
         "edition": 6,
+        "city": "Tiptur",
+        "venue": "Satya Ganapathi Seva Sangha",
+        "time": "7:00 PM",
+        "access": null
+      },
+      {
+        "date": "2026-12-05",
+        "title": "Bhajana Bharata 7",
+        "edition": 7,
+        "city": "Bhagyanagara (Hyderabad)",
+        "venue": null,
+        "time": null,
+        "access": "Private event"
+      },
+      {
+        "date": "2026-12-06",
+        "title": "Ratnan parpancha",
+        "edition": null,
+        "city": "Bengaluru",
+        "venue": "Meenakshi Rangamancha, Dodkalsandra",
+        "time": "5:30 PM",
+        "access": "Ticketed"
+      },
+      {
+        "date": "2026-12-12",
+        "title": "Kannada Rajyotsava",
+        "edition": null,
+        "city": null,
+        "venue": "Falcon City",
+        "time": null,
+        "access": "Private event"
+      },
+      {
+        "date": "2026-12-13",
+        "title": "Bhajana Bharata 8",
+        "edition": 8,
         "city": "Shivamogga",
-        "venue": "Kote Beedhi Anjaneya Temple",
-        "time": "6:00 PM"
+        "venue": "Kote Yuvakara Sangha",
+        "time": "6:00 PM",
+        "access": null
       },
       {
         "date": "2026-12-18",
-        "edition": 7,
-        "city": "Muscat, Oman",
-        "venue": "Hindu Temple",
-        "time": "6:00 PM"
+        "title": "Bhajana Bharata 9",
+        "edition": 9,
+        "city": "Muscat",
+        "venue": "OMKARA Sambhrama",
+        "time": null,
+        "access": null
+      },
+      {
+        "date": "2026-12-19",
+        "title": "Bhakti Unplugged",
+        "edition": null,
+        "city": "Mysuru",
+        "venue": "4th Mysuru Yoga Utsava, JCAC Auditorium",
+        "time": "6:00 PM",
+        "access": "Ticketed"
+      },
+      {
+        "date": "2026-12-20",
+        "title": "Bhajana Bharata 10",
+        "edition": 10,
+        "city": "Bengaluru",
+        "venue": "Bhagavadgita Vishwa Mahotsava, Sri Convention Centre, Banashakari",
+        "time": null,
+        "access": null
+      },
+      {
+        "date": "2026-12-21",
+        "title": "Bhajana Bharata 11",
+        "edition": 11,
+        "city": "Hariharapura",
+        "venue": "Sri Narasimha Temple",
+        "time": null,
+        "access": null
       },
       {
         "date": "2026-12-23",
-        "edition": 8,
+        "title": "Bhajana Bharata 12",
+        "edition": 12,
         "city": "Vijayawada, Andhra Pradesh",
         "venue": null,
-        "time": "6:00 PM"
+        "time": null,
+        "access": null
       },
       {
-        "date": "2026-12-27",
-        "edition": 9,
-        "city": "Ballari",
-        "venue": "Ayyappa Swami Temple",
-        "time": "6:00 PM"
+        "date": "2026-12-26",
+        "title": "Bhajana Bharata 13",
+        "edition": 13,
+        "city": "Bengaluru",
+        "venue": null,
+        "time": null,
+        "access": "Private event"
       }
     ]
   },
