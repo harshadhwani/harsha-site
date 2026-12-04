@@ -1,0 +1,23 @@
+.strip{background:color-mix(in oklab,var(--sanctum) 90%,transparent);backdrop-filter:blur(8px);position:sticky;top:env(safe-area-inset-top,0px);z-index:25;border-bottom:1px solid color-mix(in oklab,var(--gold) 30%,transparent)}
+.strip .wrap{display:flex;gap:10px 20px;align-items:center;justify-content:space-between;padding-block:10px;flex-wrap:wrap}
+.strip nav{display:flex;gap:4px 18px;flex-wrap:wrap;align-items:center}
+.strip a{text-decoration:none;color:var(--cream-soft)}
+.strip a:hover{color:var(--cream)}
+.strip a.bb{color:var(--sanctum);background:var(--gold);padding:4px 10px}
+.strip a.bb:hover{background:var(--gold-pale);color:var(--sanctum)}
+.strip .brand{display:inline-flex;gap:10px;align-items:center;color:var(--cream)}
+.strip .brand i{width:9px;height:9px;border-radius:50%;background:var(--tune,var(--gold));display:inline-block;transition:background .4s}
+.strip .wrap {
+  max-width:1320px; margin:auto; min-height:60px;
+  padding-left:max(16px,env(safe-area-inset-left,0px));
+  padding-right:calc(165px + env(safe-area-inset-right,0px));
+  font:400 .8rem/1.6 "Marcellus SC",Georgia,serif; letter-spacing:.13em;
+}
+.strip a[aria-current="page"] {text-decoration:underline; text-underline-offset:.25em}
+html {scroll-padding-top:6rem}
+@media(max-width:850px) {
+  .strip .wrap {display:block;padding-right:max(16px,env(safe-area-inset-right,0px))}
+  .strip .brand {min-height:40px}
+  .strip nav {padding-top:.35rem}
+  html {scroll-padding-top:10rem}
+}

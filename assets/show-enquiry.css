@@ -23,10 +23,6 @@ body > .enquiry-link {
   white-space: nowrap;
   box-shadow: 0 0 0 2px #794127;
 }
-header.strip .wrap, header.bar .wrap {
-  min-height: 60px;
-  padding-right: calc(165px + env(safe-area-inset-right, 0px));
-}
 @keyframes enquiry-flash {
   0%, 100% {background: #e3b04b; box-shadow: 0 0 0 2px #794127}
   50% {background: #fff0b4; box-shadow: 0 0 0 3px #d79835, 0 0 16px #ffc451aa}
@@ -35,9 +31,6 @@ header.strip .wrap, header.bar .wrap {
   .enquiry-link {animation: enquiry-flash 1.8s ease-in-out infinite}
 }
 @media (max-width: 850px) {
-  header.strip .wrap, header.bar .wrap {display:block;padding-right:max(16px, env(safe-area-inset-right, 0px))}
-  header .brand, header .home {min-height:40px;display:inline-flex;align-items:center}
-  header nav {padding-top:.35rem}
   body > .enquiry-link {right:calc(12px + env(safe-area-inset-right, 0px))}
 }
 .enquiry-link:hover, .enquiry-submit:hover {background: #f4dca4; transform: translateY(-2px)}

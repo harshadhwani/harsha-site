@@ -7,11 +7,6 @@
 * {box-sizing:border-box}
 body {margin:0; background:var(--sanctum); color:var(--cream); font:400 17px/1.55 "Alegreya Sans",sans-serif}
 .wrap {max-width:1240px; margin:auto; padding-inline:clamp(16px,4vw,52px)}
-.bar {position:sticky; top:0; z-index:30; background:var(--sanctum); border-bottom:var(--rule)}
-.bar .wrap {display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:1rem; padding-block:12px}
-.bar nav {display:flex; gap:1rem; flex-wrap:wrap}
-.bar a {color:var(--cream); text-decoration:none}
-.bar a:hover {color:var(--gold)}
 .caps {font:400 .9rem var(--f-caps); letter-spacing:.08em}
 :focus-visible {outline:3px solid var(--gold); outline-offset:3px}
 .agenda {max-width:1000px; padding-block:clamp(2rem,5vw,5rem) 7rem}
@@ -27,3 +22,13 @@ body {margin:0; background:var(--sanctum); color:var(--cream); font:400 17px/1.5
 .agenda li p {margin:.25rem 0 0; color:var(--cream-soft)}
 .agenda li span {color:var(--gold-pale)}
 @media(max-width:600px){.agenda li{grid-template-columns:3rem 1fr;gap:.3rem .75rem}.agenda li span{grid-column:2}.agenda li span:empty{display:none}}
+
+/* Continue the carved frieze and maroon concert-hall lighting onto both pages. */
+main::before {
+  content:""; display:block; height:32px;
+  background:var(--ground) url("../img/bb/frieze.webp") repeat-x center/auto 100%;
+  border-block:1px solid var(--gold);
+}
+main, main #show-enquiry {
+  background:radial-gradient(ellipse at 0 0, #5c1529 0, var(--ground) 34%, var(--sanctum) 78%);
+}

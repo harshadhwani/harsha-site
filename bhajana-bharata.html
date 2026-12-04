@@ -44,14 +44,6 @@ a{color:inherit}
 h1,h2,h3{font-family:var(--f-display);font-weight:400;margin:0;line-height:1.02;text-wrap:balance}
 p{margin:0}
 
-/* top bar */
-.bar{position:sticky;top:env(safe-area-inset-top,0px);z-index:30;background:color-mix(in oklab,var(--sanctum) 90%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid color-mix(in oklab,var(--gold) 35%,transparent)}
-.bar .wrap{display:flex;justify-content:space-between;align-items:center;gap:12px;padding-block:10px;flex-wrap:wrap}
-.bar a{text-decoration:none;color:var(--cream-soft)}
-.bar a:hover{color:var(--gold-pale)}
-.bar nav{display:flex;gap:6px 18px;flex-wrap:wrap}
-.home{display:inline-flex;gap:8px;align-items:center;color:var(--cream)!important}
-
 /* frieze band */
 .frieze{height:56px;background:url("img/bb/frieze.webp") repeat-x left center/auto 100%;filter:sepia(.25) saturate(1.1);border-block:2px solid var(--gold)}
 .frieze.alt{background-position:-900px center}
@@ -208,15 +200,19 @@ footer .kn{font-size:1.4rem;color:var(--gold-pale)}
   .frieze{height:40px}
 }
 </style>
+<link rel="stylesheet" href="assets/site-toolbar.css">
 <link rel="stylesheet" href="assets/show-enquiry.css">
 <link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48 64x64">
 </head>
 <body>
 <a class="enquiry-link" href="enquire.html">Enquire now</a>
-<header class="bar">
+<header class="strip">
   <div class="wrap caps">
-    <a class="home" href="index.html">← HarshaDhwani</a>
-    <nav aria-label="Page sections"><a href="schedule.html">Schedule</a><a href="#procession">The pilgrimage</a><a href="#watch">Watch</a><a href="#gallery">Gallery</a></nav>
+    <a class="brand" href="index.html"><i aria-hidden="true"></i>HarshaDhwani</a>
+    <nav aria-label="Main navigation">
+      <a href="schedule.html">Schedule</a>
+      <a class="bb" aria-current="page" href="bhajana-bharata.html">Bhajana Bharata</a><a href="index.html#youtube">YouTube</a><a href="index.html#dial">Dial</a><a href="index.html#air">AIR</a><a href="index.html#world">World</a><a href="index.html#screen">TV</a><a href="index.html#awards">Awards</a><a href="index.html#moments">Moments</a>
+    </nav>
   </div>
 </header>
 
@@ -258,10 +254,12 @@ footer .kn{font-size:1.4rem;color:var(--gold-pale)}
       </ol>
       <p class="tour-empty" id="tour-empty" hidden>No concerts are listed right now. Watch the last one below, and follow HarshaDhwani for new dates.</p>
     </section>
-    <div class="cta-row">
+    <nav class="cta-row" aria-label="Bhajana Bharata sections">
       <a class="btn solid" href="#procession">Begin the pilgrimage ↓</a>
       <a class="btn" href="https://www.youtube.com/watch?v=gfuQyKq3j3c" target="_blank" rel="noopener">Watch the Bengaluru concert ↗</a>
-    </div>
+      <a class="btn" href="#watch">Watch</a>
+      <a class="btn" href="#gallery">Gallery</a>
+    </nav>
   </div>
   <div class="frieze alt" aria-hidden="true"></div>
 </section>
