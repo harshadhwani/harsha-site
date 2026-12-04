@@ -1,0 +1,29 @@
+:root {
+  --ground:#3b0b17; --ground-2:#4c1121; --sanctum:#260710; --cream:#f7ecda;
+  --cream-soft:#d9bfa3; --gold:#e3b04b; --gold-pale:#f4dca4; --rule:1px solid #793247;
+  --f-display:"Gloock",Georgia,serif; --f-caps:"Marcellus SC",Georgia,serif;
+  color-scheme:dark;
+}
+* {box-sizing:border-box}
+body {margin:0; background:var(--sanctum); color:var(--cream); font:400 17px/1.55 "Alegreya Sans",sans-serif}
+.wrap {max-width:1240px; margin:auto; padding-inline:clamp(16px,4vw,52px)}
+.bar {position:sticky; top:0; z-index:30; background:var(--sanctum); border-bottom:var(--rule)}
+.bar .wrap {display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:1rem; padding-block:12px}
+.bar nav {display:flex; gap:1rem; flex-wrap:wrap}
+.bar a {color:var(--cream); text-decoration:none}
+.bar a:hover {color:var(--gold)}
+.caps {font:400 .9rem var(--f-caps); letter-spacing:.08em}
+:focus-visible {outline:3px solid var(--gold); outline-offset:3px}
+.agenda {max-width:1000px; padding-block:clamp(2rem,5vw,5rem) 7rem}
+.agenda .caps,.agenda time {color:var(--gold)}
+.agenda h1,.agenda h2,.agenda time {font-family:var(--f-display); font-weight:400; line-height:1.1}
+.agenda h1 {font-size:clamp(2.8rem,7vw,5.7rem); margin:.5rem 0 2rem}
+.month {color:var(--gold-pale); border-bottom:1px solid var(--gold); padding-bottom:.7rem}
+.agenda ol {padding:0; list-style:none}
+.agenda li {display:grid; grid-template-columns:3.8rem 1fr auto; gap:1.1rem; align-items:center; padding:.95rem 0; border-bottom:var(--rule)}
+.agenda time {font-size:2.1rem; text-align:center}
+.agenda small {display:block; font:400 .85rem var(--f-caps)}
+.agenda li h2 {margin:0; font-size:clamp(1.2rem,3vw,1.6rem)}
+.agenda li p {margin:.25rem 0 0; color:var(--cream-soft)}
+.agenda li span {color:var(--gold-pale)}
+@media(max-width:600px){.agenda li{grid-template-columns:3rem 1fr;gap:.3rem .75rem}.agenda li span{grid-column:2}.agenda li span:empty{display:none}}

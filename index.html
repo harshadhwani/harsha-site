@@ -363,15 +363,18 @@ footer .wrap{padding-block:34px 38px;display:grid;gap:22px}
 }
 </style>
 <link rel="stylesheet" href="assets/show-enquiry.css">
+<link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48 64x64">
+<script>if (location.hash === '#show-enquiry') location.replace('enquire.html');</script>
 </head>
 <body>
+<a class="enquiry-link" href="enquire.html">Enquire now</a>
 <header class="strip">
   <div class="wrap caps">
     <span class="brand"><i aria-hidden="true"></i>HarshaDhwani</span>
     <nav aria-label="Sections">
+      <a href="schedule.html">Schedule</a>
       <a class="bb" href="bhajana-bharata.html">Bhajana Bharata</a><a href="#youtube">YouTube</a><a href="#dial">Dial</a><a href="#air">AIR</a><a href="#world">World</a><a href="#screen">TV</a><a href="#awards">Awards</a><a href="#moments">Moments</a>
     </nav>
-    <a class="enquiry-link" href="#show-enquiry">Enquire for a show</a>
   </div>
 </header>
 
@@ -410,7 +413,7 @@ footer .wrap{padding-block:34px 38px;display:grid;gap:22px}
       <h2 id="bb-t">Bhajana Bharata, a musical pilgrimage</h2>
       <p>Bhajans, chants and theatre songs that travel across Bharata in one evening. Now on tour after the 64th Bengaluru Ganesh Utsava.</p>
       <div class="bb-next" id="bb-next" hidden><span class="caps">Next concert</span><b id="bb-next-t"></b><span id="bb-next-v"></span></div>
-      <div class="btns"><a class="btn solid" href="bhajana-bharata.html">Enter Bhajana Bharata →</a><a class="btn" href="bhajana-bharata.html#tour">All upcoming dates →</a></div>
+      <div class="btns"><a class="btn solid" href="bhajana-bharata.html">Enter Bhajana Bharata →</a><a class="btn" href="schedule.html">All upcoming dates →</a></div>
     </div>
   </div>
 </section>
@@ -649,48 +652,7 @@ footer .wrap{padding-block:34px 38px;display:grid;gap:22px}
     </div>
   </div>
 </section>
-<section id="show-enquiry" aria-labelledby="enquiry-title">
-  <div class="wrap enquiry-layout">
-    <div class="enquiry-note">
-      <span class="caps">HarshaDhwani · Show enquiries</span>
-      <h2 id="enquiry-title">Enquire for a show</h2>
-      <div id="enquiry-letter">
-        <p>Jay Sri Rama 🚩</p>
-        <p>Namaste Mahodaya,</p>
-        <p><strong>Bhajan Bharatha 🚩</strong></p>
-        <p>A new trend and a global favourite, Bhajan Bharatha is a musical pilgrimage across Bharatha, celebrating the richness of Sanatana Dharma.</p>
-        <p>Kindly share your event details so we can send you a budget for the show.</p>
-      </div>
-      <p>Raghurama<br>PS to ShreeHarsha sir · HarshaDhwani</p>
-      <img src="img/live-yellow-kurta.webp" alt="ShreeHarsha singing on stage in a yellow kurta and pink shawl" width="800" height="533" loading="lazy">
-    </div>
-    <form class="enquiry-form" id="show-enquiry-form">
-      <fieldset>
-        <legend>Event details</legend>
-        <label>District<input name="District" type="text" pattern=".*\S.*" required></label>
-        <label>State<input name="State" type="text" pattern=".*\S.*" required></label>
-        <label>Event date<input name="Event date" type="date" required></label>
-        <label>Event location<input name="Event location" type="text" pattern=".*\S.*" required></label>
-        <label>Timings<input name="Timings" type="text" pattern=".*\S.*" required></label>
-        <label>Indoor or outdoor<select name="Indoor or outdoor" required><option value="">Please select</option><option>Indoor</option><option>Outdoor</option><option>Both</option><option>To be confirmed</option></select></label>
-        <label>Approximate crowd number<input name="Approximate crowd number" type="number" min="1" step="1" required></label>
-        <label>Ticketed or public event<select name="Ticketed or public event" required><option value="">Please select</option><option>Ticketed</option><option>Public</option><option>Private</option><option>To be confirmed</option></select></label>
-      </fieldset>
-      <fieldset>
-        <legend>Event management</legend>
-        <label>Company name (optional)<input name="Company name" type="text"></label>
-        <label>Website address (optional)<input name="Website address" type="text"></label>
-      </fieldset>
-      <fieldset>
-        <legend>Streaming and broadcast</legend>
-        <label>YouTube streaming<select name="YouTube streaming" required><option value="">Please select</option><option>Yes</option><option>No</option><option>To be confirmed</option></select></label>
-        <label>Channel broadcast<select name="Channel broadcast" required><option value="">Please select</option><option>Yes</option><option>No</option><option>To be confirmed</option></select></label>
-      </fieldset>
-      <button class="enquiry-submit" type="submit">Continue to WhatsApp</button>
-      <p>Review your enquiry in WhatsApp, then send it to Raghurama.</p>
-    </form>
-  </div>
-</section>
+
 </main>
 
 <footer>
@@ -849,6 +811,6 @@ footer .wrap{padding-block:34px 38px;display:grid;gap:22px}
 })();
 </script>
 <script src="assets/profile-fab.js" defer></script>
-<script src="assets/show-enquiry.js" defer></script>
+
 </body>
 </html>

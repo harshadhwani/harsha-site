@@ -13,11 +13,19 @@
   cursor: pointer;
   transition: transform .2s, background .2s;
 }
-header a.enquiry-link, header a.enquiry-link:hover {
-  color: #260710;
+body > .enquiry-link {
+  position: fixed;
+  z-index: 100;
+  top: calc(7px + env(safe-area-inset-top, 0px));
+  right: calc(18px + env(safe-area-inset-right, 0px));
+  min-height: 44px;
   letter-spacing: .02em;
   white-space: nowrap;
   box-shadow: 0 0 0 2px #794127;
+}
+header.strip .wrap, header.bar .wrap {
+  min-height: 60px;
+  padding-right: calc(165px + env(safe-area-inset-right, 0px));
 }
 @keyframes enquiry-flash {
   0%, 100% {background: #e3b04b; box-shadow: 0 0 0 2px #794127}
@@ -26,11 +34,11 @@ header a.enquiry-link, header a.enquiry-link:hover {
 @media (prefers-reduced-motion: no-preference) {
   .enquiry-link {animation: enquiry-flash 1.8s ease-in-out infinite}
 }
-@media (max-width: 1050px) {
-  header .wrap.caps {display: grid; grid-template-columns: 1fr auto; gap: .4rem .5rem}
-  header .enquiry-link {grid-column: 2; grid-row: 1; padding-inline: .8rem}
-  header nav {grid-column: 1 / -1; grid-row: 2}
-  section#show-enquiry {scroll-margin-top: 10rem}
+@media (max-width: 850px) {
+  header.strip .wrap, header.bar .wrap {display:block;padding-right:max(16px, env(safe-area-inset-right, 0px))}
+  header .brand, header .home {min-height:40px;display:inline-flex;align-items:center}
+  header nav {padding-top:.35rem}
+  body > .enquiry-link {right:calc(12px + env(safe-area-inset-right, 0px))}
 }
 .enquiry-link:hover, .enquiry-submit:hover {background: #f4dca4; transform: translateY(-2px)}
 .enquiry-link:focus-visible, #show-enquiry :focus-visible {outline: 3px solid #f4dca4; outline-offset: 3px}
@@ -42,7 +50,7 @@ header a.enquiry-link, header a.enquiry-link:hover {
   padding-block: clamp(3rem, 6vw, 6rem);
 }
 .enquiry-note .caps {color: var(--gold)}
-.enquiry-note h2 {font: 400 clamp(2.4rem, 5vw, 4.8rem)/1.04 var(--f-display); margin: .7rem 0 1.5rem}
+.enquiry-note h1 {font: 400 clamp(2.4rem, 5vw, 4.8rem)/1.04 var(--f-display); margin: .7rem 0 1.5rem}
 .enquiry-note p {max-width: 44ch; margin: .6rem 0}
 .enquiry-note img {width: 100%; max-width: 440px; height: auto; display: block; margin-top: 1.5rem; border-bottom: 3px solid var(--gold)}
 .enquiry-form {align-self: start; padding: clamp(1rem, 3vw, 2.5rem); background: var(--ground-2); border: var(--rule); border-top: 3px solid var(--gold)}
