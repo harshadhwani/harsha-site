@@ -1,0 +1,45 @@
+.enquiry-link, .enquiry-submit {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 48px;
+  padding: .6rem 1rem;
+  border: 1px solid #f4dca4;
+  border-radius: 2rem;
+  background: #e3b04b;
+  color: #260710;
+  font: 700 1rem/1.2 "Alegreya Sans", "Segoe UI", sans-serif;
+  text-decoration: none;
+  cursor: pointer;
+  transition: transform .2s, background .2s;
+}
+.enquiry-link {
+  position: fixed;
+  z-index: 60;
+  left: calc(16px + env(safe-area-inset-left, 0px));
+  bottom: calc(18px + env(safe-area-inset-bottom, 0px));
+  box-shadow: 0 3px 18px #26071099, 0 0 0 2px #57162b;
+}
+.enquiry-link:hover, .enquiry-submit:hover {background: #f4dca4; transform: translateY(-2px)}
+.enquiry-link:focus-visible, #show-enquiry :focus-visible {outline: 3px solid #f4dca4; outline-offset: 3px}
+#show-enquiry {scroll-margin-top: 5rem; border-block: 1px solid var(--gold); background: var(--sanctum)}
+.enquiry-layout {
+  display: grid;
+  grid-template-columns: minmax(0, .85fr) minmax(0, 1.15fr);
+  gap: clamp(2rem, 5vw, 5rem);
+  padding-block: clamp(3rem, 6vw, 6rem);
+}
+.enquiry-note .caps {color: var(--gold)}
+.enquiry-note h2 {font: 400 clamp(2.4rem, 5vw, 4.8rem)/1.04 var(--f-display); margin: .7rem 0 1.5rem}
+.enquiry-note p {max-width: 44ch; margin: .6rem 0}
+.enquiry-note img {width: 100%; max-width: 440px; height: auto; display: block; margin-top: 1.5rem; border-bottom: 3px solid var(--gold)}
+.enquiry-form {align-self: start; padding: clamp(1rem, 3vw, 2.5rem); background: var(--ground-2); border: var(--rule); border-top: 3px solid var(--gold)}
+.enquiry-form fieldset {display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; min-width: 0; margin: 0 0 1.6rem; padding: 0; border: 0}
+.enquiry-form legend {width: 100%; padding: 0 0 .5rem; margin-bottom: .8rem; border-bottom: var(--rule); color: var(--gold-pale); font: 400 1.35rem var(--f-display)}
+.enquiry-form label {min-width: 0; display: flex; flex-direction: column; justify-content: end; gap: .3rem}
+.enquiry-form input, .enquiry-form select {width: 100%; min-width: 0; min-height: 44px; border: 1px solid #ae8969; border-radius: .25rem; padding: .55rem; background: var(--sanctum); color: var(--cream); font: inherit}
+.enquiry-form p {margin: .6rem 0 0; color: var(--cream-soft)}
+@media(max-width: 780px){.enquiry-layout{grid-template-columns: 1fr}.enquiry-note img{display:none}}
+@media(max-width: 540px){.enquiry-form fieldset{grid-template-columns: 1fr}.enquiry-link{left:calc(10px + env(safe-area-inset-left,0px));bottom:calc(12px + env(safe-area-inset-bottom,0px));padding:.55rem .75rem;font-size:.9rem}}
+@media(max-width: 360px){.enquiry-link{bottom:calc(84px + env(safe-area-inset-bottom,0px))}}
+@media(prefers-reduced-motion: reduce){.enquiry-link,.enquiry-submit{transition:none;transform:none}}
