@@ -13,12 +13,24 @@
   cursor: pointer;
   transition: transform .2s, background .2s;
 }
-.enquiry-link {
-  position: fixed;
-  z-index: 60;
-  left: calc(16px + env(safe-area-inset-left, 0px));
-  bottom: calc(18px + env(safe-area-inset-bottom, 0px));
-  box-shadow: 0 3px 18px #26071099, 0 0 0 2px #57162b;
+header a.enquiry-link, header a.enquiry-link:hover {
+  color: #260710;
+  letter-spacing: .02em;
+  white-space: nowrap;
+  box-shadow: 0 0 0 2px #794127;
+}
+@keyframes enquiry-flash {
+  0%, 100% {background: #e3b04b; box-shadow: 0 0 0 2px #794127}
+  50% {background: #fff0b4; box-shadow: 0 0 0 3px #d79835, 0 0 16px #ffc451aa}
+}
+@media (prefers-reduced-motion: no-preference) {
+  .enquiry-link {animation: enquiry-flash 1.8s ease-in-out infinite}
+}
+@media (max-width: 1050px) {
+  header .wrap.caps {display: grid; grid-template-columns: 1fr auto; gap: .4rem .5rem}
+  header .enquiry-link {grid-column: 2; grid-row: 1; padding-inline: .8rem}
+  header nav {grid-column: 1 / -1; grid-row: 2}
+  section#show-enquiry {scroll-margin-top: 10rem}
 }
 .enquiry-link:hover, .enquiry-submit:hover {background: #f4dca4; transform: translateY(-2px)}
 .enquiry-link:focus-visible, #show-enquiry :focus-visible {outline: 3px solid #f4dca4; outline-offset: 3px}
@@ -40,6 +52,5 @@
 .enquiry-form input, .enquiry-form select {width: 100%; min-width: 0; min-height: 44px; border: 1px solid #ae8969; border-radius: .25rem; padding: .55rem; background: var(--sanctum); color: var(--cream); font: inherit}
 .enquiry-form p {margin: .6rem 0 0; color: var(--cream-soft)}
 @media(max-width: 780px){.enquiry-layout{grid-template-columns: 1fr}.enquiry-note img{display:none}}
-@media(max-width: 540px){.enquiry-form fieldset{grid-template-columns: 1fr}.enquiry-link{left:calc(10px + env(safe-area-inset-left,0px));bottom:calc(12px + env(safe-area-inset-bottom,0px));padding:.55rem .75rem;font-size:.9rem}}
-@media(max-width: 360px){.enquiry-link{bottom:calc(84px + env(safe-area-inset-bottom,0px))}}
+@media(max-width: 540px){.enquiry-form fieldset{grid-template-columns: 1fr}}
 @media(prefers-reduced-motion: reduce){.enquiry-link,.enquiry-submit{transition:none;transform:none}}
