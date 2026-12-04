@@ -1,0 +1,40 @@
+.concert-links {
+  background: #4c1121;
+  border-bottom: 1px solid #ab7836;
+}
+.concert-links .wrap {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem 2rem;
+  padding-block: 1rem;
+}
+.concert-link-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: .5rem 1rem;
+}
+.concert-link-row h2 {
+  color: #f7ecda;
+  font: 400 clamp(1.2rem, 2vw, 1.6rem)/1.2 var(--f-display);
+}
+.concert-link-row p {color: #f4dca4; margin: .15rem 0 0}
+.event-action {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: .45rem 1rem;
+  border-radius: 2rem;
+  background: #e3b04b;
+  color: #260710;
+  font: 700 1rem/1.2 "Alegreya Sans", sans-serif;
+  text-decoration: none;
+}
+.event-action:hover, .event-action:focus-visible {background: #fff0b4}
+.agenda .event-access {display: grid; justify-items: start; gap: .35rem}
+@media(max-width: 720px) {
+  .concert-links .wrap {grid-template-columns: 1fr; gap: .6rem}
+  .concert-link-row + .concert-link-row {border-top: 1px solid #995d54; padding-top: .6rem}
+}

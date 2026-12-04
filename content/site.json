@@ -164,12 +164,13 @@
       },
       {
         "date": "2026-12-06",
-        "title": "Ratnan parpancha",
+        "title": "Ratnan Prapancha",
         "edition": null,
         "city": "Bengaluru",
         "venue": "Meenakshi Rangamancha, Dodkalsandra",
         "time": "5:30 PM",
-        "access": "Ticketed"
+        "access": "Ticketed",
+        "ticket_url": "https://www.spotmyevent.in/events/kavi-geetha-bhava-bengaluru-2026-91"
       },
       {
         "date": "2026-12-12",
@@ -205,7 +206,8 @@
         "city": "Mysuru",
         "venue": "4th Mysuru Yoga Utsava, JCAC Auditorium",
         "time": "6:00 PM",
-        "access": "Ticketed"
+        "access": "Ticketed",
+        "event_url": "https://mysuruyogautsava.com/"
       },
       {
         "date": "2026-12-20",
