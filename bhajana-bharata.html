@@ -199,6 +199,21 @@ footer .kn{font-size:1.4rem;color:var(--gold-pale)}
   
   .frieze{height:40px}
 }
+/* Muscat concert */
+.muscat{width:min(100%,900px);min-width:0;margin:12px auto 8px;text-align:center}
+.muscat h2{font-size:clamp(1.7rem,4vw,2.7rem);margin:6px 0;color:var(--cream)}
+.muscat p{margin:4px auto;line-height:1.45}
+.muscat .caps,.muscat time{color:var(--gold-pale)}
+.muscat [lang=kn]{font-family:var(--f-kn);line-height:1.8}
+.muscat .poster-switch{display:flex;justify-content:center;gap:10px;margin:16px auto}
+.muscat button{min-height:44px;min-width:100px;padding:6px 14px;border:1px solid var(--gold);border-radius:24px;background:var(--sanctum);color:var(--cream);font:inherit;cursor:pointer}
+.muscat button[aria-pressed=true]{background:var(--gold-pale);color:var(--sanctum)}
+.muscat .poster-link{display:block}
+.muscat img{display:block;width:100%;height:auto;border:1px solid var(--gold)}
+.muscat .poster-link span{display:inline-block;margin-top:8px;color:var(--gold-pale);text-decoration:underline;text-underline-offset:4px}
+.muscat details{margin:10px auto;max-width:65ch}
+.muscat summary{cursor:pointer;color:var(--gold-pale)}
+@media(max-width:640px){.muscat .poster-link{max-width:400px;margin:auto}.muscat img{aspect-ratio:788/1400}}
 </style>
 <link rel="stylesheet" href="assets/site-toolbar.css">
 <link rel="stylesheet" href="assets/show-enquiry.css">
@@ -234,6 +249,30 @@ footer .kn{font-size:1.4rem;color:var(--gold-pale)}
     </div>
     <p class="tagline">A Musical Pilgrimage</p>
     <p class="sub">ShreeHarsha and the HarshaDhwani team take the audience across Bharata through bhajans, melody and collective devotion. After the 64th Bengaluru Ganesh Utsava, the December tour includes Tiptur, Shivamogga, Muscat and Vijayawada.</p>
+    <section class="muscat" id="muscat" aria-labelledby="muscat-title">
+      <p class="caps">9th edition · International concert</p>
+      <h2 id="muscat-title">Bhajana Bharata in Muscat</h2>
+      <p><time datetime="2026-12-18T18:00:00+04:00">Friday, 18 December 2026 · 6 PM Oman time</time></p>
+      <p>Sri Krishna Temple Auditorium, Darsait, Muscat · Entry open to all</p>
+      <p lang="kn">ಭಜನ ಭಾರತ · ಮಸ್ಕತ್ · ೧೮ ಡಿಸೆಂಬರ್ ೨೦೨೬, ಸಂಜೆ ೬ ಗಂಟೆಗೆ<br>ಶ್ರೀ ಕೃಷ್ಣ ಮಂದಿರ ಸಭಾಂಗಣ, ದಾರಸೇಟ್ · ಎಲ್ಲರಿಗೂ ಪ್ರವೇಶ</p>
+      <div class="poster-switch" role="group" aria-label="Poster language">
+        <button type="button" data-poster="en" aria-pressed="true">English</button>
+        <button type="button" data-poster="kn" lang="kn" aria-pressed="false">ಕನ್ನಡ</button>
+      </div>
+      <a class="poster-link" href="img/bb/muscat-9-en.webp">
+        <picture>
+          <source media="(max-width:640px)" srcset="img/bb/muscat-9-en-portrait.webp">
+          <img src="img/bb/muscat-9-en.webp" width="1400" height="788" loading="lazy" alt="English poster for Bhajana Bharata 9 in Muscat featuring ShreeHarsha, the two co-singers and five instrumentalists">
+        </picture>
+        <span>Open full-size poster</span>
+      </a>
+      <details>
+        <summary>About the concert and artists</summary>
+        <p>Join ShreeHarsha for a musical pilgrimage from Karnataka to sacred places across India at the 15th Omkara Anjaneya Pooja Mahotsava, organised by Oman Karnataka Aradhana Samithi.</p>
+        <p lang="kn">ಕರ್ನಾಟಕದಿಂದ ಅಖಂಡ ಭಾರತದ ಉದ್ದಗಲಕ್ಕೂ ಹರಿಯುವ ಭಕ್ತಿ ಸುಧೆ. ನಾದ ಮತ್ತು ಭಕ್ತಿಯ ತಂತುಗಳಿಂದ ದೇಶದ ವಿಭಿನ್ನ ಸಂಪ್ರದಾಯ ಹಾಗೂ ಪುಣ್ಯಕ್ಷೇತ್ರಗಳನ್ನು ಬೆಸೆಯುವ ಈ ಸಂಗೀತ ತೀರ್ಥಯಾತ್ರೆಯಲ್ಲಿ ನೀವೂ ಹಾಡಿ.</p>
+        <p>Sundresh Singh and Roopashree join ShreeHarsha on vocals, with Melwin Leema (keyboard), Vinay Rangdhol (rhythm pad), Aathmaram Nayak (tabla), Pradeep Kiggal (bass guitar) and Karan Jain (lead guitar).</p>
+      </details>
+    </section>
     <section class="tour" id="tour" aria-labelledby="tour-t">
       <div class="tour-head"><h2 id="tour-t"><a href="schedule.html">Upcoming concerts</a></h2><span class="caps">HarshaDhwani · December 2026</span></div>
       <div class="next" id="next" aria-live="polite"></div>
@@ -245,7 +284,7 @@ footer .kn{font-size:1.4rem;color:var(--gold-pale)}
         <li class="stop" data-date="2026-12-06"><span class="d">6 Dec</span><span class="ed">Ratnan Prapancha</span><span class="where"><b>Bengaluru</b><span>Meenakshi Rangamancha, Dodkalsandra · Ticketed</span></span><span class="t">5:30 PM</span></li>
         <li class="stop" data-date="2026-12-12"><span class="d">12 Dec</span><span class="ed">Kannada Rajyotsava</span><span class="where"><b>Falcon City</b><span>Private event</span></span><span class="t"></span></li>
         <li class="stop" data-date="2026-12-13"><span class="d">13 Dec</span><span class="ed">Bhajana Bharata 8</span><span class="where"><b>Shivamogga</b><span>Kote Yuvakara Sangha</span></span><span class="t">6:00 PM</span></li>
-        <li class="stop" data-date="2026-12-18"><span class="d">18 Dec</span><span class="ed">Bhajana Bharata 9</span><span class="where"><b>Muscat</b><span>OMKARA Sambhrama</span></span><span class="t"></span></li>
+        <li class="stop" data-date="2026-12-18"><span class="d">18 Dec</span><span class="ed">Bhajana Bharata 9</span><span class="where"><b>Muscat</b><span>OMKARA Sambhrama · Sri Krishna Temple Auditorium, Darsait</span></span><span class="t">6 PM Oman time</span></li>
         <li class="stop" data-date="2026-12-19"><span class="d">19 Dec</span><span class="ed">Bhakti Unplugged</span><span class="where"><b>Mysuru</b><span>4th Mysuru Yoga Utsava, JCAC Auditorium · Ticketed</span></span><span class="t">6:00 PM</span></li>
         <li class="stop" data-date="2026-12-20"><span class="d">20 Dec</span><span class="ed">Bhajana Bharata 10</span><span class="where"><b>Bengaluru</b><span>Bhagavadgita Vishwa Mahotsava, Sri Convention Centre, Banashakari</span></span><span class="t"></span></li>
         <li class="stop" data-date="2026-12-21"><span class="d">21 Dec</span><span class="ed">Bhajana Bharata 11</span><span class="where"><b>Hariharapura</b><span>Sri Narasimha Temple</span></span><span class="t"></span></li>
@@ -394,6 +433,29 @@ footer .kn{font-size:1.4rem;color:var(--gold-pale)}
 
 <script>
 (function(){
+
+  // Keep the full-size link in sync with the selected language and viewport.
+  (function(){
+    const feature=document.getElementById('muscat');
+    if(Date.now()>=Date.parse('2026-12-19T00:00:00+04:00')){
+      feature.remove();
+      return;
+    }
+    const link=feature.querySelector('.poster-link'), img=link.querySelector('img');
+    const source=link.querySelector('source'), small=matchMedia(source.media);
+    const buttons=feature.querySelectorAll('[data-poster]');
+    function syncLink(){link.href=small.matches?source.srcset:img.src}
+    buttons.forEach(button=>button.addEventListener('click',()=>{
+      const lang=button.dataset.poster, base='img/bb/muscat-9-'+lang;
+      buttons.forEach(b=>b.setAttribute('aria-pressed',String(b===button)));
+      source.srcset=base+'-portrait.webp';
+      img.src=base+'.webp';
+      img.alt=(lang==='kn'?'Kannada':'English')+' poster for Bhajana Bharata 9 in Muscat featuring ShreeHarsha, the two co-singers and five instrumentalists';
+      syncLink();
+    }));
+    small.addEventListener('change',syncLink);
+    syncLink();
+  })();
 
   // upcoming tour: drop finished dates, feature the next one with a countdown
   (function(){
