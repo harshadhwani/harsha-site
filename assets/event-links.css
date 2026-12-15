@@ -8,6 +8,7 @@
   gap: 1rem 2rem;
   padding-block: 1rem;
 }
+.concert-link-row:only-child {grid-column: 1 / -1}
 .concert-link-row {
   display: flex;
   align-items: center;
