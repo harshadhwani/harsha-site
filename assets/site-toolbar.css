@@ -6,7 +6,16 @@
 .strip a.bb{color:var(--sanctum);background:var(--gold);padding:4px 10px}
 .strip a.bb:hover{background:var(--gold-pale);color:var(--sanctum)}
 .strip .brand{display:inline-flex;gap:10px;align-items:center;color:var(--cream)}
-.strip .brand i{width:9px;height:9px;border-radius:50%;background:var(--tune,var(--gold));display:inline-block;transition:background .4s}
+.strip .brand-logo {display:block; width:40px; height:40px; border:1px solid var(--gold); border-radius:8px}
+.gal figure {position:relative}
+.photo-download {
+  position:absolute; bottom:6px; right:6px; z-index:1;
+  display:inline-flex; align-items:center; min-height:36px; padding:0 .65rem;
+  color:#fff3db; background:#390c19; border:1px solid #e3b04b; border-radius:6px;
+  font:700 .875rem/1.2 "Alegreya Sans",sans-serif; text-decoration:none;
+}
+.photo-download:hover, .photo-download:focus-visible {color:#260710; background:#f4dca4}
+.photo-download:focus-visible {outline:2px solid white; outline-offset:2px}
 .strip .wrap {
   max-width:1320px; margin:auto; min-height:60px;
   padding-left:max(16px,env(safe-area-inset-left,0px));
