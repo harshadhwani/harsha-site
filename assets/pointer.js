@@ -26,6 +26,7 @@
   }
 
   const labels = [
+    ['.preview', 'View photo'],
     ['.feat, .tl, .reel a, .vlink, .live, .song', 'Watch video'],
     ['.flip-wrap', 'Bhajana Bharata'],
     ['.poster-link', 'View poster'],
@@ -51,7 +52,7 @@
 
   function update(element) {
     // Preserve native editing, resize and drag feedback.
-    if (!element || element.closest('input, textarea, select, [contenteditable], .glass, .dragging')) return hide();
+    if (document.querySelector('dialog[open]') || !element || element.closest('input, textarea, select, [contenteditable], .glass, .dragging')) return hide();
     const next = element.closest('a, button, label, summary, [role="button"]') || root;
     if (target === next) return;
     target = next;

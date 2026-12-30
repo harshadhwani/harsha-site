@@ -1,0 +1,25 @@
+.collection {padding-block:clamp(2rem,4vw,4rem) 6rem}
+h1,h2 {font:400 clamp(3.5rem,7vw,6rem)/1.1 var(--f-display); margin:0 0 1.25rem}
+h2 {font-size:clamp(2rem,4vw,3.25rem); margin-top:3rem}
+.chapters,.controls,figcaption {display:flex; align-items:center; justify-content:space-between}
+.chapters {flex-wrap:wrap; gap:.4rem 2rem; justify-content:flex-start; border-block:var(--rule); padding:.5rem 0}
+.chapters a {font:400 1rem var(--f-caps); letter-spacing:.05em}
+.chapters small {color:var(--cream-soft); margin-left:.25rem}
+main a,dialog a,dialog button {color:var(--gold-pale); text-decoration:none; display:inline-flex; align-items:center; min-height:44px}
+main a:hover,dialog a:hover,dialog button:hover {color:white; text-decoration:underline; text-underline-offset:4px}
+.photos {columns:3; column-gap:1.4rem}
+figure {break-inside:avoid; margin:0 0 1.3rem; display:inline-block; width:100%}
+.preview,.preview img {display:block; width:100%; height:auto; background:white}
+figcaption {color:var(--cream-soft); font-size:.94rem; border-bottom:var(--rule)}
+figcaption a,#save {font-weight:700}
+dialog {padding:0 1rem; width:min(96vw,1100px); background:var(--sanctum); color:var(--cream); border:1px solid var(--gold)}
+dialog::backdrop {background:#100208e8}
+dialog button {font:inherit; background:none; border:0; min-width:44px; justify-content:center; cursor:pointer}
+#prev,#next {font-size:1.7rem}
+#large {display:block; width:100%; height:calc(90dvh - 116px); object-fit:contain}
+.controls {min-height:54px}
+html:has(dialog[open]) {overflow:hidden}
+html.pointer-active:has(dialog[open]),html.pointer-active:has(dialog[open]) * {cursor:auto!important}
+html:has(dialog[open]) .site-pointer {display:none}
+@media(max-width:900px){.photos{columns:2}}
+@media(max-width:560px){.photos{columns:1}.chapters{gap:0 1rem}.chapters a{font-size:.9rem}}
